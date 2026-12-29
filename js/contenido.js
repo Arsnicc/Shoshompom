@@ -1,7 +1,7 @@
 // EDITA SOLO ESTE ARCHIVO para personalizar la página.
 window.CONTENIDO = {
   nombre: 'Angélica',
-  edad: 24,
+  edad: 23,
   firma: 'Con todo mi amor, tu Pwi 🥺',
   razones: [
     'Tu forma de mirarme cuando etas feli.',

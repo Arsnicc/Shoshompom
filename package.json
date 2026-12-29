@@ -1,0 +1,9 @@
+{
+  "name": "para-angelica",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/app.css -o ./public/css/app.css --minify",
+    "dev": "tailwindcss -i ./src/app.css -o ./public/css/app.css --watch"
+  },
+  "devDependencies": { "tailwindcss": "^4.1.0", "@tailwindcss/cli": "^4.1.0" }
+}

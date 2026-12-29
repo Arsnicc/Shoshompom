@@ -1,0 +1,24 @@
+Ñ<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Para Angélica</title>
+  <link rel="icon" href="img/corazon.webp">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Young+Serif&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="cielo" aria-hidden="true" class="pointer-events-none fixed inset-0 -z-10 overflow-hidden"></div>
+  <nav aria-label="Secciones" class="sticky top-0 z-10 flex justify-center gap-1 bg-noche/80 p-3 text-sm backdrop-blur"></nav>
+  <main id="app" tabindex="-1" class="mx-auto max-w-6xl px-4 py-6 text-center outline-hidden"></main>
+  <audio id="musica" src="audio/musica.mp3" loop preload="auto"></audio>
+  <div id="controles" class="fixed right-3 bottom-3 z-40 flex items-center gap-3 rounded-full bg-noche/90 p-2 pr-4" hidden>
+    <button id="sonido" class="btn text-sm"></button>
+    <input id="volumen" type="range" min="0" max="100" value="70" aria-label="Volumen de la música" class="w-28 cursor-pointer accent-conejo">
+  </div>
+  <script src="js/contenido.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
